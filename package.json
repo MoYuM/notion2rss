@@ -11,16 +11,16 @@
 	},
 	"dependencies": {
 		"@notionhq/client": "^2.3.0",
-		"markdown-it": "^14.1.0",
+		"markdown-it": "^14.3.3",
 		"rss": "^1.2.2",
 		"notion-to-md": "^3.1.9"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"@cloudflare/vitest-pool-workers": "^0.23.0",
 		"@types/markdown-it": "^14.1.2",
 		"@types/rss": "0.0.32",
 		"typescript": "^5.5.2",
-		"vitest": "~3.0.7",
-		"wrangler": "^4.16.0"
+		"vitest": "~5.1.2",
+		"wrangler": "^4.124.0"
 	}
 }
